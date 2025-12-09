@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL ANDALUS NOVA GROUP OF COMPANIES</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header */
+        header {
+            background-color: #0B3D91;
+            color: #fff;
+            padding: 20px 0;
+        }
+        header .container {
+            width: 90%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            font-size: 28px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: #fff;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url('hero-image.jpg') center/cover no-repeat;
+            color: #fff;
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+        .hero .btn {
+            background-color: #FFD700;
+            color: #0B3D91;
+            padding: 12px 25px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 0;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+        h2.section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 32px;
+            color: #0B3D91;
+        }
+
+        /* About */
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+        }
+
+        /* Companies / Divisions */
+        .companies {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .company {
+            background-color: #f4f4f4;
+            padding: 20px;
+            margin: 15px;
+            width: 300px;
+            border-radius: 8px;
+        }
+        .company h3 {
+            color: #0B3D91;
+            margin-bottom: 15px;
+        }
+        .company ul {
+            list-style: disc;
+            margin-left: 20px;
+        }
+
+        /* Contact */
+        .contact-form {
+            max-width: 600px;
+            margin: auto;
+        }
+        .contact-form input, 
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .contact-form button {
+            padding: 12px 25px;
+            background-color: #0B3D91;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0B3D91;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            .companies {
+                flex-direction: column;
+                align-items: center;
+            }
+            header .container {
+                flex-direction: column;
+            }
+            nav ul {
+                flex-direction: column;
+                margin-top: 15px;
+            }
+            nav ul li {
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>AL ANDALUS NOVA GROUP OF COMPANIES</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#companies">Our Companies</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h2>Excellence Across Real Estate, Trading, and Technical Services</h2>
+        <p>Transforming ideas into reality with innovation, integrity, and client satisfaction.</p>
+        <a href="#about" class="btn">Learn More</a>
+    </section>
+
+    <!-- About Us -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <p>Andalus Nova General Trading is a dynamic trading and investment company based in Dubai, United Arab of Emirates. We specialize in importing, exporting, and distributing selected products with a focus on food and beverages and other fast-moving consumer goods. Our role is to bridge the gab between reliable producers and serious buyers, creating win-win partnerships and stable, long-term business relationships.</p>
+            <p><strong>Our Mission:</strong> Our mission is to provide our partners with smart, flexible, and transparent trading solutions
+
+we work to simplify import and export process, reduce risk, and deliver real value through market knowledge, strong realationships, and professional execution.</p>
+            <p><strong>Our Vision:</strong> To become a trusted regional player in trade and investment, connecting Dubai with key global markets and building brands that stand for quality and reliability.</p>
+        </div>
+    </section>
+
+    <!-- Companies / Divisions -->
+    <section class="companies-section" id="companies">
+        <div class="container">
+            <h2 class="section-title">Our Companies</h2>
+            <div class="companies">
+                <!-- Real Estate -->
+                <div class="company">
+                    <h3>AL ANDALUS NOVA REAL ESTATE LLC</h3>
+                    <p>We provide comprehensive real estate solutions that meet the needs of investors, homeowners, and businesses.</p>
+                    <ul>
+                        <li>Buying & Selling Properties</li>
+                        <li>Leasing & Renting Solutions</li>
+                        <li>Property Management</li>
+                        <li>Real Estate Consultancy</li>
+                    </ul>
+                </div>
+                <!-- General Trading -->
+                <div class="company">
+                    <h3>AL ANDALUS NOVA REAL ESTATE GENERAL TRADING LLC</h3>
+                    <p>Specializing in delivering quality products and services efficiently to meet business needs.</p>
+                    <ul>
+                        <li>Supply of Quality Products</li>
+                        <li>Import & Export Solutions</li>
+                        <li>Distribution & Logistics</li>
+                    </ul>
+                </div>
+                <!-- Technical Services -->
+                <div class="company">
+                    <h3>AL ANDALUS NOVA REAL ESTATE TECHNICAL SERVICES LLC</h3>
+                    <p>Providing expert technical and engineering solutions to support operational excellence.</p>
+                    <ul>
+                        <li>Technical & Engineering Consultancy</li>
+                        <li>Maintenance & Support Services</li>
+                        <li>Project Management</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <p style="text-align:center;">Whether you are a manufacturer, distributor, or buyer looking for a realiable partner in Dubai, we are ready to talk. Please fill in the form below or contact us directly via email or phone, and our team will get back to you as soon as possible.</p>
+            <div class="contact-form">
+                <form>
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="text" placeholder="Company Name" required>
+                    <input type="text" placeholder="Country" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="tel" placeholder="Phone Number">
+                    <textarea placeholder="Type of Inquiry" rows="5" required></textarea>
+                    <button type="submit">Message</button>
+                </form>
+            </div>
+            <p style="text-align:center; margin-top:20px;">Address: Office No.1204, International Business Tower Business Bay, P.O Box 12644, Dubai | Phone: +971 045669021  | Email: info@alandalusnova.com</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 AL ANDALUS NOVA GROUP OF COMPANIES. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
